@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc">
+  <title id="title">Shruti Mahajan's learning toolkit</title>
+  <desc id="desc">Programming, web, data, AI and machine learning, and development tools connected as points in a growing orbit.</desc>
+  <style>
+    .bg{fill:#10131a;stroke:#242a35}.ink{fill:#f1f3f5}.muted{fill:#b0b4be}.accent{fill:#c4f36b}.dim{fill:#767d89}.mono{font-family:"DM Mono",Consolas,monospace;letter-spacing:1.3px}.sans{font-family:Manrope,"Segoe UI",sans-serif}.orbit{transform-origin:500px 302px;animation:turn 100s linear infinite}
+    @keyframes turn{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.orbit{animation:none}}
+    @media(max-width:500px){.head{font-size:37px}.group{font-size:36px}.items{font-size:29px}.label{font-size:23px}}
+  </style>
+  <rect class="bg" x="1" y="1" width="998" height="558" rx="16"/>
+  <text class="accent mono label" x="54" y="62" font-size="14">A GROWING PRACTICE / 03</text>
+  <text class="ink sans head" x="54" y="112" font-size="37" font-weight="700" letter-spacing="-1">The toolkit is a map,</text>
+  <text class="muted sans head" x="54" y="153" font-size="29">not a finished checklist.</text>
+  <g class="orbit" fill="none" stroke="#c4f36b" stroke-opacity=".22">
+    <ellipse cx="500" cy="320" rx="390" ry="176"/>
+    <ellipse cx="500" cy="320" rx="310" ry="218" transform="rotate(22 500 320)"/>
+    <ellipse cx="500" cy="320" rx="210" ry="252" transform="rotate(-25 500 320)"/>
+  </g>
+  <path d="M500 320 178 234m322 86 613-55M500 320l-50 150m50-150 410 120m-410-120 60-235" fill="none" stroke="#c4f36b" stroke-opacity=".22"/>
+  <g fill="#c4f36b">
+    <circle cx="178" cy="234" r="5"/><circle cx="613" cy="265" r="5"/><circle cx="450" cy="470" r="5"/>
+    <circle cx="910" cy="440" r="5"/><circle cx="560" cy="85" r="5"/>
+  </g>
+  <circle cx="500" cy="320" r="43" fill="#171b24" stroke="#c4f36b" stroke-opacity=".5"/>
+  <circle cx="500" cy="320" r="4" fill="#c4f36b"/>
+  <text class="accent mono" x="500" y="313" text-anchor="middle" font-size="11">KEEP</text>
+  <text class="accent mono" x="500" y="331" text-anchor="middle" font-size="11">LEARNING</text>
+  <g class="sans">
+    <text class="accent mono label" x="80" y="207" font-size="12">01 / LOGIC</text>
+    <text class="ink group" x="80" y="233" font-size="20" font-weight="700">Programming</text>
+    <text class="muted items" x="80" y="260" font-size="15">Python · Java · C</text>
+
+    <text class="accent mono label" x="682" y="208" font-size="12">02 / INTERFACE</text>
+    <text class="ink group" x="682" y="234" font-size="20" font-weight="700">Web</text>
+    <text class="muted items" x="682" y="261" font-size="15">HTML · CSS · JavaScript</text>
+
+    <text class="accent mono label" x="334" y="447" font-size="12">03 / STRUCTURE</text>
+    <text class="ink group" x="334" y="474" font-size="20" font-weight="700">Databases</text>
+    <text class="muted items" x="334" y="501" font-size="15">MySQL · SQLite</text>
+
+    <text class="accent mono label" x="741" y="395" font-size="12">04 / EXPLORATION</text>
+    <text class="ink group" x="741" y="422" font-size="20" font-weight="700">AI + machine learning</text>
+    <text class="muted items" x="741" y="449" font-size="15">ML · data prep · Python libraries</text>
+
+    <text class="accent mono label" x="430" y="83" font-size="12">05 / MAKING</text>
+    <text class="ink group" x="430" y="110" font-size="20" font-weight="700">Tools</text>
+    <text class="muted items" x="430" y="137" font-size="15">VS Code · Git · GitHub</text>
+  </g>
+  <path d="M54 526h892" stroke="#242a35"/>
+  <text class="dim mono label" x="54" y="546" font-size="11">COURSEWORK / PRACTICE / PROJECTS</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-labelledby="title desc">
+  <title id="title">Indian Sign Language Translator project exploration</title>
+  <desc id="desc">An abstract hand outline held inside orbital rings, representing exploration of sign recognition and communication accessibility.</desc>
+  <style>
+    .bg{fill:#10131a;stroke:#242a35}.ink{fill:#f1f3f5}.muted{fill:#b0b4be}.accent{fill:#c4f36b}.mono{font-family:"DM Mono",Consolas,monospace;letter-spacing:1.6px}.sans{font-family:Manrope,"Segoe UI",sans-serif}.orbit{transform-origin:260px 210px;animation:turn 60s linear infinite}
+    @keyframes turn{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.orbit{animation:none}}
+    @media(max-width:500px){.title{font-size:46px}.copy{font-size:30px}.tag{font-size:26px}.eyebrow{font-size:22px}}
+  </style>
+  <rect class="bg" x="1" y="1" width="998" height="418" rx="16"/>
+  <g class="orbit" fill="none" stroke="#c4f36b">
+    <ellipse cx="260" cy="210" rx="162" ry="94" opacity=".22"/>
+    <ellipse cx="260" cy="210" rx="119" ry="153" transform="rotate(36 260 210)" opacity=".18"/>
+    <circle cx="260" cy="210" r="73" opacity=".14"/>
+  </g>
+  <circle cx="260" cy="210" r="54" fill="#c4f36b" fill-opacity=".06" stroke="#c4f36b" stroke-opacity=".4"/>
+  <path d="M247 243c-5-5-8-13-8-22v-45c0-7 11-7 11 0v29-50c0-8 12-8 12 0v43-54c0-8 12-8 12 0v55-43c0-8 12-8 12 0v48l8-14c5-8 16-2 12 6l-17 37c-5 11-12 17-24 17h-4c-9 0-17-2-24-7Z" fill="none" stroke="#c4f36b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="260" cy="210" r="4" fill="#c4f36b"/>
+  <path d="M70 354h380" stroke="#242a35"/>
+  <text class="accent mono eyebrow" x="520" y="94" font-size="15">01 / ACCESSIBILITY + RECOGNITION</text>
+  <text class="ink sans title" x="520" y="160" font-size="39" font-weight="700" letter-spacing="-1">Indian Sign Language</text>
+  <text class="ink sans title" x="520" y="207" font-size="39" font-weight="700" letter-spacing="-1">Translator</text>
+  <text class="muted sans copy" x="520" y="258" font-size="20">Explores sign recognition as a</text>
+  <text class="muted sans copy" x="520" y="286" font-size="20">communication-accessibility concept.</text>
+  <text class="accent mono tag" x="520" y="342" font-size="14">PYTHON  /  COMPUTER VISION  /  MACHINE LEARNING</text>
+  <path d="M520 366h352" stroke="#242a35"/>
+  <circle cx="878" cy="366" r="3" fill="#c4f36b"/>
+</svg>

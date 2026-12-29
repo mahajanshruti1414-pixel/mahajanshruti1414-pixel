@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-labelledby="title desc">
+  <title id="title">A closing note from Shruti Mahajan</title>
+  <desc id="desc">Curious minds, useful things — a calm closing composition of orbital linework and a bright point of light.</desc>
+  <style>
+    .bg{fill:#f4f6ed;stroke:#d9dfcf}.ink{fill:#20271b}.muted{fill:#535d4d}.accent{fill:#526f24}.mono{font-family:"DM Mono",Consolas,monospace;letter-spacing:1.5px}.sans{font-family:Manrope,"Segoe UI",sans-serif}.orbit{transform-origin:970px 105px;animation:turn 54s linear infinite}
+    @keyframes turn{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.orbit{animation:none}}
+    @media(max-width:500px){.headline{font-size:50px}.note{font-size:26px}.eyebrow{font-size:22px}}
+  </style>
+  <rect class="bg" x="1" y="1" width="1198" height="208" rx="16"/>
+  <text class="accent mono eyebrow" x="58" y="57" font-size="13">KEEP THE QUESTIONS COMING</text>
+  <text class="ink sans headline" x="58" y="117" font-size="43" font-weight="700" letter-spacing="-1.5">Curious minds, useful things.</text>
+  <text class="muted sans note" x="60" y="157" font-size="17">Learning, building, and getting a little better every day.</text>
+  <g class="orbit" fill="none" stroke="#526f24">
+    <ellipse cx="970" cy="105" rx="154" ry="50" opacity=".28"/>
+    <ellipse cx="970" cy="105" rx="110" ry="78" transform="rotate(46 970 105)" opacity=".22"/>
+    <circle cx="970" cy="105" r="34" opacity=".3"/>
+  </g>
+  <circle cx="970" cy="105" r="6" fill="#526f24"/>
+  <circle cx="1087" cy="74" r="4" fill="#526f24"/>
+</svg>

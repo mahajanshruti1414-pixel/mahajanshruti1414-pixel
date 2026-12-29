@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title id="title">Shruti Mahajan — Computer Science Engineering student</title>
+  <desc id="desc">A warm, paper-like orbital composition with olive linework. Curious ideas, carefully crafted into useful software.</desc>
+  <style>
+    .bg{fill:#f4f6ed}.panel{fill:#eef1e6;stroke:#d9dfcf}.ink{fill:#20271b}.muted{fill:#535d4d}.accent{fill:#526f24}.line{fill:none;stroke:#526f24;stroke-opacity:.24}.mono{font-family:"DM Mono",Consolas,monospace;letter-spacing:2px}.sans{font-family:Manrope,"Segoe UI",sans-serif}.orbit{transform-origin:930px 200px;animation:turn 48s linear infinite}.pulse{animation:pulse 5s ease-in-out infinite}
+    @keyframes turn{to{transform:rotate(360deg)}}@keyframes pulse{50%{opacity:.48}}
+    @media(prefers-reduced-motion:reduce){.orbit,.pulse{animation:none}}
+    @media(max-width:500px){.name{font-size:78px}.role{font-size:54px}.value{font-size:43px}.micro{font-size:24px}.orbit{opacity:.55}}
+  </style>
+  <rect class="bg" width="1200" height="400" rx="18"/>
+  <path class="panel" d="M22 1h1156a21 21 0 0 1 21 21v356a21 21 0 0 1-21 21H22A21 21 0 0 1 1 378V22A21 21 0 0 1 22 1Z"/>
+  <path d="M44 47h46" stroke="#526f24" stroke-width="2"/>
+  <text class="accent mono micro" x="104" y="52" font-size="16">A PRACTICE OF CURIOSITY / 01</text>
+  <text class="ink sans name" x="58" y="158" font-size="72" font-weight="800" letter-spacing="-4">Shruti Mahajan</text>
+  <text class="accent mono role" x="62" y="210" font-size="25">COMPUTER SCIENCE ENGINEERING STUDENT</text>
+  <text class="muted sans value" x="62" y="264" font-size="23">Curious ideas, carefully crafted</text>
+  <text class="muted sans value" x="62" y="296" font-size="23">into useful software.</text>
+  <path d="M62 333h316" stroke="#d9dfcf"/>
+  <circle cx="66" cy="358" r="4" fill="#526f24"/>
+  <text class="muted mono micro" x="80" y="363" font-size="13">ASPIRING SOFTWARE DEVELOPER</text>
+  <g class="orbit" fill="none" stroke="#526f24" stroke-width="1">
+    <ellipse cx="930" cy="200" rx="202" ry="100" opacity=".26"/>
+    <ellipse cx="930" cy="200" rx="156" ry="132" transform="rotate(58 930 200)" opacity=".2"/>
+    <ellipse cx="930" cy="200" rx="126" ry="175" transform="rotate(-52 930 200)" opacity=".14"/>
+    <circle cx="930" cy="200" r="68" opacity=".2"/>
+  </g>
+  <g class="pulse">
+    <circle cx="930" cy="200" r="28" fill="#526f24" fill-opacity=".08" stroke="#526f24" stroke-opacity=".6"/>
+    <circle cx="930" cy="200" r="6" fill="#526f24"/>
+    <circle cx="1077" cy="144" r="5" fill="#526f24"/>
+    <circle cx="808" cy="294" r="3" fill="#526f24"/>
+    <path d="M930 162v-18m0 112v-18m-38-38h-18m112 0h-18" stroke="#526f24" stroke-opacity=".55"/>
+  </g>
+  <path d="M1110 68v24m-12-12h24M772 88v16m-8-8h16" stroke="#526f24" stroke-opacity=".5"/>
+  <text class="muted mono" x="1088" y="350" font-size="12" opacity=".8">LEARN / MAKE / REFINE</text>
+</svg>

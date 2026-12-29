@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-labelledby="title desc">
+  <title id="title">Fuel Consumption Prediction project exploration</title>
+  <desc id="desc">An abstract data plot moves through a sequence of input, model, and estimate markers, without implying measured results.</desc>
+  <style>
+    .bg{fill:#eef1e6;stroke:#d9dfcf}.ink{fill:#20271b}.muted{fill:#535d4d}.accent{fill:#526f24}.mono{font-family:"DM Mono",Consolas,monospace;letter-spacing:1.6px}.sans{font-family:Manrope,"Segoe UI",sans-serif}.trace{stroke-dasharray:6 9;animation:flow 22s linear infinite}
+    @keyframes flow{to{stroke-dashoffset:-180}}@media(prefers-reduced-motion:reduce){.trace{animation:none}}
+    @media(max-width:500px){.title{font-size:48px}.copy{font-size:30px}.tag{font-size:27px}.eyebrow{font-size:22px}}
+  </style>
+  <rect class="bg" x="1" y="1" width="998" height="418" rx="16"/>
+  <path d="M66 110h370M66 165h370M66 220h370M66 275h370M66 330h370" stroke="#d9dfcf"/>
+  <path d="M80 324V100M80 324h362" stroke="#697260" stroke-opacity=".6"/>
+  <path d="m99 286 62-42 61 19 67-81 67 21 70-105" fill="none" stroke="#526f24" stroke-opacity=".84" stroke-width="2" class="trace"/>
+  <g fill="#eef1e6" stroke="#526f24" stroke-width="2">
+    <circle cx="99" cy="286" r="5"/><circle cx="161" cy="244" r="5"/><circle cx="222" cy="263" r="5"/>
+    <circle cx="289" cy="182" r="5"/><circle cx="356" cy="203" r="5"/><circle cx="426" cy="98" r="6"/>
+  </g>
+  <path d="M125 356h280" stroke="#d9dfcf"/>
+  <text class="muted mono" x="125" y="380" font-size="12">INPUT</text>
+  <text class="muted mono" x="244" y="380" font-size="12">MODEL</text>
+  <text class="muted mono" x="352" y="380" font-size="12">ESTIMATE</text>
+  <text class="accent mono eyebrow" x="520" y="94" font-size="15">02 / DATA + PREDICTION</text>
+  <text class="ink sans title" x="520" y="160" font-size="39" font-weight="700" letter-spacing="-1">Fuel Consumption</text>
+  <text class="ink sans title" x="520" y="207" font-size="39" font-weight="700" letter-spacing="-1">Prediction</text>
+  <text class="muted sans copy" x="520" y="258" font-size="20">Explores how input data could inform</text>
+  <text class="muted sans copy" x="520" y="286" font-size="20">estimated fuel consumption.</text>
+  <text class="accent mono tag" x="520" y="342" font-size="14">PYTHON  /  DATA PREPROCESSING  /  MACHINE LEARNING</text>
+  <path d="M520 366h352" stroke="#d9dfcf"/>
+  <circle cx="878" cy="366" r="3" fill="#526f24"/>
+</svg>

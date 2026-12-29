@@ -1,28 +1,115 @@
-# Personal portfolio
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/hero-light.svg">
+    <img src="assets/readme/hero-dark.svg" width="100%" alt="Shruti Mahajan, Computer Science Engineering student and aspiring software developer. Curious ideas, carefully crafted into useful software.">
+  </picture>
+</p>
 
-A responsive, static portfolio made with HTML, CSS, and vanilla JavaScript. No build step or framework is required.
+<p align="center">
+  <a href="https://github.com/mahajanshruti1414-pixel/Sign-language-Translator-project">Sign Language Translator</a>
+  &nbsp; / &nbsp;
+  <a href="https://github.com/mahajanshruti1414-pixel/Fuel_consumption_prediction">Fuel Consumption Prediction</a>
+  &nbsp; / &nbsp;
+  <a href="mailto:mahajanshruti1414@gmail.com">Email</a>
+</p>
 
-## Run locally in VS Code
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
+    <img src="assets/readme/divider-dark.svg" width="100%" alt="Fine orbital line divider">
+  </picture>
+</p>
 
-1. Open this folder in VS Code.
-2. Open `index.html` in a browser, or install the **Live Server** extension and choose **Open with Live Server** for automatic refresh while editing.
-3. Google Fonts and Font Awesome load from their CDNs, so those assets need an internet connection. The page itself is otherwise static.
+## A little about me
 
-## Personalize the portfolio
+I'm Shruti Mahajan, a Diploma in Computer Science Engineering student at Government Polytechnic, Sadalga. I'm an aspiring software developer who enjoys turning curious ideas into useful, carefully crafted software. I'm interested in software development, web, and applied AI/ML, and I learn by building and refining.
 
-- Update the location and introduction text in `index.html` if your details change.
-- Add your portrait as `images/profile.jpg`. The current hero uses an initials placeholder; to use the photo, replace the `.profile-placeholder` element in `index.html` with `<img class="profile-photo" src="images/profile.jpg" alt="Portrait of Shruti Mahajan">`.
-- Add your resume PDF at `resume/resume.pdf`. The download button will then link to it.
-- The AI & ML certificate is included at `certificates/shruti-aiml-certificate.pdf` and linked from the Certifications section.
-- Replace the GitHub and LinkedIn placeholder text in `index.html` with links to your profiles. The contact form opens a pre-filled message in the visitor's email app using the configured contact address.
-- The form validates all fields in the browser. It does not send or store messages on a server; use a form service or your own backend if you want direct submission.
-- Update the education dates and achievements only with details that apply to you. Replace the sample project descriptions and add actual repository/demo URLs. Add certifications only after completing them.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
+    <img src="assets/readme/divider-dark.svg" width="100%" alt="Fine orbital line divider">
+  </picture>
+</p>
 
-## Publish with GitHub Pages
+## Featured projects
 
-1. Create a GitHub repository and upload the contents of this folder to its root.
-2. In the repository, open **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**, select your default branch and the `/(root)` folder, then save.
-4. Wait for the deployment to finish. GitHub Pages will show the published site URL in the Pages settings.
+<a href="https://github.com/mahajanshruti1414-pixel/Sign-language-Translator-project">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/project-sign-light.svg">
+    <img src="assets/readme/project-sign-dark.svg" width="100%" alt="Indian Sign Language Translator — an exploration of sign recognition as a communication-accessibility concept, using Python, computer vision, and machine learning.">
+  </picture>
+</a>
 
-Keep `index.html` at the repository root for the default Pages setup. Before publishing, verify that your resume and image files are present and that all personal links point to your profiles.
+**Indian Sign Language Translator**  
+Explores sign recognition as a communication-accessibility concept.  
+`Python` · `Computer vision` · `Machine learning` · [Repository](https://github.com/mahajanshruti1414-pixel/Sign-language-Translator-project)
+
+<a href="https://github.com/mahajanshruti1414-pixel/Fuel_consumption_prediction">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/project-fuel-light.svg">
+    <img src="assets/readme/project-fuel-dark.svg" width="100%" alt="Fuel Consumption Prediction — an exploration of how input data could inform estimated fuel consumption, using Python, data preprocessing, and machine learning.">
+  </picture>
+</a>
+
+**Fuel Consumption Prediction**  
+Explores how input data could inform estimated fuel consumption.  
+`Python` · `Data preprocessing` · `Machine learning` · [Repository](https://github.com/mahajanshruti1414-pixel/Fuel_consumption_prediction)
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
+    <img src="assets/readme/divider-dark.svg" width="100%" alt="Fine orbital line divider">
+  </picture>
+</p>
+
+## The learning toolkit
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/stack-light.svg">
+    <img src="assets/readme/stack-dark.svg" width="100%" alt="A growing toolkit, grouped as connected orbits: programming with Python, Java, and C; web with HTML, CSS, and JavaScript; databases with MySQL and SQLite; AI and machine learning with data preparation and Python libraries; tools with VS Code, Git, and GitHub.">
+  </picture>
+</p>
+
+- **Programming:** Python, Java, C
+- **Web:** HTML, CSS, JavaScript
+- **Databases:** MySQL, SQLite
+- **AI & machine learning:** machine learning, data preparation, Python libraries
+- **Tools:** VS Code, Git, GitHub
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
+    <img src="assets/readme/divider-dark.svg" width="100%" alt="Fine orbital line divider">
+  </picture>
+</p>
+
+## Experience highlights
+
+- **Diploma in Computer Science Engineering** — Government Polytechnic, Sadalga. Studying computing fundamentals, programming, web development, databases, and introductory AI/ML. Dates were not listed in the portfolio.
+- **Introduction to AI & ML** — Infosys Springboard certificate, completed September 16, 2026. [View certificate](certificates/shruti-aiml-certificate.pdf)
+- **Learning beyond the classroom** — Building projects and developing practical skills alongside academic studies.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
+    <img src="assets/readme/divider-dark.svg" width="100%" alt="Fine orbital line divider">
+  </picture>
+</p>
+
+## Contact
+
+Open to learning, meaningful conversations, and opportunities to build something useful.
+
+**[mahajanshruti1414@gmail.com](mailto:mahajanshruti1414@gmail.com)** · Nippani, India
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/footer-light.svg">
+    <img src="assets/readme/footer-dark.svg" width="100%" alt="Curious minds, useful things. Learning, building, and getting a little better every day.">
+  </picture>
+</p>
+
+---
+
+**Details to add when available:** education dates; verified project outcomes and any live demos; GitHub profile and LinkedIn URLs; a resume file (the portfolio currently links to a resume that is not present).

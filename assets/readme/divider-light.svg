@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-labelledby="title desc">
+  <title id="title">Orbital section divider</title><desc id="desc">A fine olive orbit between sections.</desc>
+  <rect width="1200" height="64" fill="none"/>
+  <path d="M0 32h485m230 0h485" stroke="#d9dfcf"/>
+  <ellipse cx="600" cy="32" rx="94" ry="17" fill="none" stroke="#526f24" stroke-opacity=".5"/>
+  <ellipse cx="600" cy="32" rx="62" ry="25" fill="none" stroke="#526f24" stroke-opacity=".3" transform="rotate(22 600 32)"/>
+  <circle cx="600" cy="32" r="4" fill="#526f24"/>
+  <circle cx="690" cy="26" r="2" fill="#526f24"/>
+</svg>
