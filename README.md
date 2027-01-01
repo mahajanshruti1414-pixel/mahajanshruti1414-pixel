@@ -112,4 +112,31 @@ Open to learning, meaningful conversations, and opportunities to build something
 
 ---
 
-**Details to add when available:** education dates; verified project outcomes and any live demos; GitHub profile and LinkedIn URLs; a resume file (the portfolio currently links to a resume that is not present).
+**Details to add when available:** education dates, verified project outcomes, and any live demos.
+
+## Run locally
+
+No build step, package installation, or framework is needed.
+
+1. Open `index.html` in a browser, or start a local server from this folder:
+
+   ```sh
+   python -m http.server 8000
+   ```
+
+2. Visit `http://localhost:8000`.
+
+The contact form validates the message and opens the visitor's default email app. Replace the included resume with an updated PDF when needed.
+
+## Project structure
+
+```text
+index.html                 Portfolio content and page sections
+style.css                  Responsive layout, styles, and animations
+script.js                  Navigation, reveal effects, and contact form
+assets/readme/             Repository preview graphics
+certificates/              Certificate PDF
+images/profile.jpg         Portfolio hero portrait
+images/project-images/     Project image assets
+resume/                     Downloadable resume PDF
+```
